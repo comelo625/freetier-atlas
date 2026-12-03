@@ -8,7 +8,8 @@ GitHub Pages publishes this repository from the main branch /docs folder.
 import html
 import os
 import sys
-from datetime import date
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -69,7 +70,7 @@ def card(p):
 def build():
     providers = load_providers()
     cards = "\n".join(card(p) for p in providers)
-    today = date.today().isoformat()
+    today = datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
