@@ -1,0 +1,20 @@
+name: Hoody
+url: https://hoody.com
+type: Free computer (VPS-like)
+cost: "$0, no card required"
+resources: "3 computers share 2 vCPU / 3 GB RAM / 20 GB disk; 10 Mbps each way; no traffic quota"
+regions:
+  - Helsinki, FI
+  - Gravelines, FR
+  - Sydney, AU
+  - Beauharnois, CA
+  - Falkenstein, DE
+  - "Singapore, SG (unavailable at signup, 2026-12-02: 'no room right now')"
+signup: Email only; email verification required
+expiry: "No fixed expiry, not a trial. Offered 'while places last'; subject to periodic review, in particular after a year; may be ended to make room for new users, with notice first (EEA/UK/CH at least 30 days)."
+terms_notes: "AUP 4.5(b) allows a private authenticated VPN/proxy/tunnel endpoint for personal use only. Written confirmation from Hoody Support received 2026-12-02. Free machines share IPs; abuse reports may lead to a pause for inspection."
+status: active
+source:
+  - https://hoody.com
+  - "Hoody Support email, 2026-12-02"
+last_verified: "2026-12-03"

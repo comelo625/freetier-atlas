@@ -1,0 +1,14 @@
+name: Render
+url: https://render.com
+type: Free web service (PaaS)
+cost: "$0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold"
+resources: "Free web service tier (sleeps after inactivity)"
+regions:
+  - Multiple regions (account-based)
+signup: Email only to register; card required at deploy time
+expiry: "No stated expiry for the free tier"
+terms_notes: "Deploy is blocked by a card wall ('Add Card' dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule."
+status: active (card required in practice)
+source:
+  - https://render.com
+last_verified: "2026-12-02"

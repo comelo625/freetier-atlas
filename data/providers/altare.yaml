@@ -1,0 +1,17 @@
+name: Altare
+url: https://altare.gg
+type: Free cloud server (app platform)
+cost: "$0, no card required"
+resources: "Always Free: 4 GiB memory, 125% CPU, 20 GiB disk, 1 app slot; plus U3 storage 10 GB, KV 1 GB, 1 database each (256 MB), 10 edge functions, 2 tunnels"
+regions:
+  - Tokyo, JP (jp-tyo01 — frequently no capacity)
+  - Stockholm, SE
+  - Singapore, SG (sg-sgp — listed on status page only)
+signup: Email and password; email verification required; no Discord linking required
+expiry: "No stated expiry (Always Free tier)"
+terms_notes: "Terms ban running public proxies/VPNs. Whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from Altare."
+status: active (capacity-limited)
+source:
+  - https://altare.gg
+  - https://console.altare.gg
+last_verified: "2026-12-03"

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreeTier Atlas — an open directory of free-tier hosting</title>
+<meta name="description" content="An open, sourced directory of free-tier cloud hosting offers. Verified facts, not marketing claims. No ads, no tracking.">
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.55; }
+  header { border-bottom: 1px solid #ddd; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .tagline { color: #555; margin: 0; }
+  .status { display: inline-block; background: #fff3cd; border: 1px solid #e6c87a; border-radius: 4px; padding: 2px 8px; font-size: 13px; margin-top: 12px; }
+  input[type="search"] { width: 100%; padding: 10px 12px; font-size: 16px; border: 1px solid #bbb; border-radius: 6px; margin: 8px 0 20px; box-sizing: border-box; }
+  .card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .card h2 { margin: 0 0 4px; font-size: 20px; }
+  .card h2 a { color: #0b5fff; text-decoration: none; }
+  .meta { color: #555; font-size: 14px; margin: 4px 0; }
+  .label { font-weight: 600; }
+  .terms { background: #f6f6f6; border-left: 3px solid #999; padding: 8px 12px; font-size: 14px; margin: 10px 0 0; }
+  section { margin-top: 32px; }
+  footer { border-top: 1px solid #ddd; margin-top: 40px; padding-top: 12px; color: #777; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FreeTier Atlas</h1>
+  <p class="tagline">An open, sourced directory of free-tier cloud hosting — verified facts, not marketing claims. No ads, no tracking, no affiliate links.</p>
+  <span class="status">Status: early development — 6 providers listed so far. Corrections welcome.</span>
+</header>
+
+<input type="search" id="q" placeholder="Search providers, regions, e.g. card, Tokyo…" oninput="filterCards()">
+
+<main id="list">
+  <article class="card" data-text="hoody free computer (vps-like) $0, no card required helsinki, fi, gravelines, fr, sydney, au, beauharnois, ca, falkenstein, de, singapore, sg (unavailable at signup, 2026-12-02: &#x27;no room right now&#x27;) active aup 4.5(b) allows a private authenticated vpn/proxy/tunnel endpoint for personal use only. written confirmation from hoody support received 2026-12-02. free machines share ips; abuse reports may lead to a pause for inspection.">
+    <h2><a href="https://hoody.com">Hoody</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Type:</span> Free computer (VPS-like) · <span class="label">Cost:</span> $0, no card required</p>
+    <p class="meta"><span class="label">Resources:</span> 3 computers share 2 vCPU / 3 GB RAM / 20 GB disk; 10 Mbps each way; no traffic quota</p>
+    <p class="meta"><span class="label">Regions:</span> Helsinki, FI, Gravelines, FR, Sydney, AU, Beauharnois, CA, Falkenstein, DE, Singapore, SG (unavailable at signup, 2026-12-02: &#x27;no room right now&#x27;)</p>
+    <p class="meta"><span class="label">Signup:</span> Email only; email verification required</p>
+    <p class="meta"><span class="label">Expiry:</span> No fixed expiry, not a trial. Offered &#x27;while places last&#x27;; subject to periodic review, in particular after a year; may be ended to make room for new users, with notice first (EEA/UK/CH at least 30 days).</p>
+    <p class="terms"><span class="label">Terms note:</span> AUP 4.5(b) allows a private authenticated VPN/proxy/tunnel endpoint for personal use only. Written confirmation from Hoody Support received 2026-12-02. Free machines share IPs; abuse reports may lead to a pause for inspection.</p>
+    <p class="meta">Source: <a href="https://hoody.com">https://hoody.com</a> · Hoody Support email, 2026-12-02 · Last verified: 2026-12-03</p>
+  </article>
+
+  <article class="card" data-text="altare free cloud server (app platform) $0, no card required tokyo, jp (jp-tyo01 — frequently no capacity), stockholm, se, singapore, sg (sg-sgp — listed on status page only) active (capacity-limited) terms ban running public proxies/vpns. whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from altare.">
+    <h2><a href="https://altare.gg">Altare</a></h2>
+    <p class="meta"><span class="label">Status:</span> active (capacity-limited)</p>
+    <p class="meta"><span class="label">Type:</span> Free cloud server (app platform) · <span class="label">Cost:</span> $0, no card required</p>
+    <p class="meta"><span class="label">Resources:</span> Always Free: 4 GiB memory, 125% CPU, 20 GiB disk, 1 app slot; plus U3 storage 10 GB, KV 1 GB, 1 database each (256 MB), 10 edge functions, 2 tunnels</p>
+    <p class="meta"><span class="label">Regions:</span> Tokyo, JP (jp-tyo01 — frequently no capacity), Stockholm, SE, Singapore, SG (sg-sgp — listed on status page only)</p>
+    <p class="meta"><span class="label">Signup:</span> Email and password; email verification required; no Discord linking required</p>
+    <p class="meta"><span class="label">Expiry:</span> No stated expiry (Always Free tier)</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms ban running public proxies/VPNs. Whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from Altare.</p>
+    <p class="meta">Source: <a href="https://altare.gg">https://altare.gg</a> · <a href="https://console.altare.gg">https://console.altare.gg</a> · Last verified: 2026-12-03</p>
+  </article>
+
+  <article class="card" data-text="nodaroo free vps $0; a public ipv4 costs credits (about $2.50) — the free tier is ipv6-only united states, amsterdam, nl (no japan or singapore) active (unstable) terms are silent on proxy/vpn/tunnel use. provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the discord sign-in redirect failed on mobile the same day.">
+    <h2><a href="https://free.nodaroo.com">Nodaroo</a></h2>
+    <p class="meta"><span class="label">Status:</span> active (unstable)</p>
+    <p class="meta"><span class="label">Type:</span> Free VPS · <span class="label">Cost:</span> $0; a public IPv4 costs credits (about $2.50) — the free tier is IPv6-only</p>
+    <p class="meta"><span class="label">Resources:</span> Free VPS; exact specifications not recorded in our check</p>
+    <p class="meta"><span class="label">Regions:</span> United States, Amsterdam, NL (no Japan or Singapore)</p>
+    <p class="meta"><span class="label">Signup:</span> Sign-in via Discord (&#x27;Continue with Discord&#x27;)</p>
+    <p class="meta"><span class="label">Expiry:</span> Not recorded</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms are silent on proxy/VPN/tunnel use. Provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the Discord sign-in redirect failed on mobile the same day.</p>
+    <p class="meta">Source: <a href="https://free.nodaroo.com">https://free.nodaroo.com</a> · Last verified: 2026-12-03</p>
+  </article>
+
+  <article class="card" data-text="royat free app hosting (paas) $0, no card required france (paris/roubaix, ovh) closed (enforced) node deployed and verified 2026-12-01 (exit 5.135.232.192, paris/roubaix, ovh). account deactivated on 2026-12-02 evening (&#x27;this account is deactivated. contact royat deploy support.&#x27;). do not re-register.">
+    <h2><a href="https://royat.io">Royat</a></h2>
+    <p class="meta"><span class="label">Status:</span> closed (enforced)</p>
+    <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> $0, no card required</p>
+    <p class="meta"><span class="label">Resources:</span> Free plan: 1 app + 1 database, 256 MB RAM / 0.25 CPU</p>
+    <p class="meta"><span class="label">Regions:</span> France (Paris/Roubaix, OVH)</p>
+    <p class="meta"><span class="label">Signup:</span> Email only; no card</p>
+    <p class="meta"><span class="label">Expiry:</span> Not applicable — account deactivated by the platform</p>
+    <p class="terms"><span class="label">Terms note:</span> Node deployed and verified 2026-12-01 (exit 5.135.232.192, Paris/Roubaix, OVH). Account deactivated on 2026-12-02 evening (&#x27;This account is deactivated. Contact Royat Deploy support.&#x27;). Do not re-register.</p>
+    <p class="meta">Source: <a href="https://royat.io">https://royat.io</a> · Last verified: 2026-12-02</p>
+  </article>
+
+  <article class="card" data-text="voroa free app hosting (paas) $0, no card required not recorded closed (enforced) terms section 5 text permits &#x27;a private tunnel only you use&#x27;, but the platform stopped the service minutes after it went live (2026-12-01) as disallowed proxy/tunnel software. the enforcement action contradicts the text; the action is what counts.">
+    <h2><a href="https://getvoroa.com">Voroa</a></h2>
+    <p class="meta"><span class="label">Status:</span> closed (enforced)</p>
+    <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> $0, no card required</p>
+    <p class="meta"><span class="label">Resources:</span> Free tier; exact specifications not recorded in our check</p>
+    <p class="meta"><span class="label">Regions:</span> Not recorded</p>
+    <p class="meta"><span class="label">Signup:</span> Email only; no card</p>
+    <p class="meta"><span class="label">Expiry:</span> Not applicable — service was stopped by the platform</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms section 5 text permits &#x27;a private tunnel only you use&#x27;, but the platform stopped the service minutes after it went live (2026-12-01) as disallowed proxy/tunnel software. The enforcement action contradicts the text; the action is what counts.</p>
+    <p class="meta">Source: <a href="https://getvoroa.com">https://getvoroa.com</a> · Last verified: 2026-12-01</p>
+  </article>
+
+  <article class="card" data-text="render free web service (paas) $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold multiple regions (account-based) active (card required in practice) deploy is blocked by a card wall (&#x27;add card&#x27; dialog, $1 temporary authorization hold). verified 2026-12-02: no card was entered, no service was created. effectively unusable under a no-card rule.">
+    <h2><a href="https://render.com">Render</a></h2>
+    <p class="meta"><span class="label">Status:</span> active (card required in practice)</p>
+    <p class="meta"><span class="label">Type:</span> Free web service (PaaS) · <span class="label">Cost:</span> $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold</p>
+    <p class="meta"><span class="label">Resources:</span> Free web service tier (sleeps after inactivity)</p>
+    <p class="meta"><span class="label">Regions:</span> Multiple regions (account-based)</p>
+    <p class="meta"><span class="label">Signup:</span> Email only to register; card required at deploy time</p>
+    <p class="meta"><span class="label">Expiry:</span> No stated expiry for the free tier</p>
+    <p class="terms"><span class="label">Terms note:</span> Deploy is blocked by a card wall (&#x27;Add Card&#x27; dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule.</p>
+    <p class="meta">Source: <a href="https://render.com">https://render.com</a> · Last verified: 2026-12-02</p>
+  </article>
+</main>
+
+<section>
+  <h2>How we verify</h2>
+  <p>Every fact on this page carries a source and a “last verified” date. We only list what someone actually tried and can link to. If a fact is wrong, open an issue or a pull request — corrections are the whole point.</p>
+</section>
+
+<section>
+  <h2>Contribute</h2>
+  <p>Add a provider you have actually tried, with sources, in <code>data/providers/*.yaml</code>. Keep claims small and dated: write what you verified, not what you assume. See <a href="https://github.com/comelo625/freetier-atlas/blob/main/docs/CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+</section>
+
+<footer>
+  FreeTier Atlas — code MIT, data CC BY 4.0. Last updated: 2026-12-03.<br>
+  Infrastructure partner: (none yet — this space is reserved for a future sponsor, by agreement.)
+</footer>
+
+<script>
+function filterCards() {
+  const q = document.getElementById('q').value.toLowerCase();
+  document.querySelectorAll('#list .card').forEach(c => {
+    c.style.display = c.dataset.text.includes(q) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+name: Nodaroo
+url: https://free.nodaroo.com
+type: Free VPS
+cost: "$0; a public IPv4 costs credits (about $2.50) — the free tier is IPv6-only"
+resources: "Free VPS; exact specifications not recorded in our check"
+regions:
+  - United States
+  - Amsterdam, NL (no Japan or Singapore)
+signup: "Sign-in via Discord ('Continue with Discord')"
+expiry: "Not recorded"
+terms_notes: "Terms are silent on proxy/VPN/tunnel use. Provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the Discord sign-in redirect failed on mobile the same day."
+status: active (unstable)
+source:
+  - https://free.nodaroo.com
+last_verified: "2026-12-03"
