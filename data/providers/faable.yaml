@@ -9,7 +9,7 @@ signup: "Git account sign-up; no card"
 expiry: "No expiry (permanent free plan)"
 terms_notes: "Free apps sleep after 30 minutes idle and wake on request. A daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. Commercial use is allowed on the free plan."
 status: active
-verification: "Docs and pricing reviewed (2026-12-04); not deployed by us"
+verification: "Docs and pricing reviewed (2026-12-03); not deployed by us"
 source:
   - https://faable.com/docs/deploy/pricing
-last_verified: "2026-12-04"
+last_verified: "2026-12-03"

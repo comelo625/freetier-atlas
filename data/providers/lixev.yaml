@@ -9,7 +9,7 @@ signup: "Sign-up details not recorded"
 expiry: "Free-period length not confirmed on this check; an earlier check (2026-11-30) found one free month, then shutdown with data deleted after 15 days"
 terms_notes: "Terms silent on proxy/VPN/tunnel use (2026-11-30 check)."
 status: active
-verification: "Homepage reviewed 2026-12-04; free-terms details from the 2026-11-30 check; not deployed by us"
+verification: "Homepage reviewed 2026-12-03; free-terms details from the 2026-11-30 check; not deployed by us"
 source:
   - https://lixev.uz
-last_verified: "2026-12-04"
+last_verified: "2026-12-03"

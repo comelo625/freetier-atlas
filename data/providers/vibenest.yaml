@@ -9,7 +9,7 @@ signup: "GitHub deploy; signup details not recorded"
 expiry: "No expiry (permanent free tier)"
 terms_notes: "Terms ban only 'public open proxies/VPN exits'. A personal authenticated node is not literally a public exit, but this has not been confirmed with the provider."
 status: active
-verification: "Docs and pricing reviewed (2026-12-04); not deployed by us"
+verification: "Docs and pricing reviewed (2026-12-03); not deployed by us"
 source:
   - https://www.vibenest.net/pricing
-last_verified: "2026-12-04"
+last_verified: "2026-12-03"

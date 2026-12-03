@@ -3,7 +3,7 @@
 All notable changes to FreeTier Atlas, in reverse chronological order. Only
 real, completed work is listed — no planned or projected items.
 
-## 2026-12-04
+## 2026-12-03
 
 - Added 3 providers: VibeNest, Faable, Lixev (9 providers total).
 - Mobile layout improvements: no horizontal overflow on narrow screens,
