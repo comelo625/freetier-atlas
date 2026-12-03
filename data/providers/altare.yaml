@@ -11,6 +11,7 @@ signup: Email and password; email verification required; no Discord linking requ
 expiry: "No stated expiry (Always Free tier)"
 terms_notes: "Terms ban running public proxies/VPNs. Whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from Altare."
 status: active (capacity-limited)
+verification: "Registered and tested by us; server creation failed on capacity (2026-12-03)"
 source:
   - https://altare.gg
   - https://console.altare.gg

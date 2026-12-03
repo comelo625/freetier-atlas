@@ -1,0 +1,15 @@
+name: Lixev
+url: https://lixev.uz
+type: Free app hosting (PaaS)
+cost: "Free start offered ('Start for free'); pricing details not shown on the homepage"
+resources: "Smallest tier: 0.1 vCPU, 1 GB RAM, 1.2 GB SSD; 2 workspaces, 2 domains, free SSL; PostgreSQL, MySQL, Redis; Git/Docker deploy"
+regions:
+  - Tashkent, Uzbekistan (Airnet data centre, TIER III)
+signup: "Sign-up details not recorded"
+expiry: "Free-period length not confirmed on this check; an earlier check (2026-11-30) found one free month, then shutdown with data deleted after 15 days"
+terms_notes: "Terms silent on proxy/VPN/tunnel use (2026-11-30 check)."
+status: active
+verification: "Homepage reviewed 2026-12-04; free-terms details from the 2026-11-30 check; not deployed by us"
+source:
+  - https://lixev.uz
+last_verified: "2026-12-04"

@@ -9,6 +9,7 @@ signup: Email only; no card
 expiry: "Not applicable — service was stopped by the platform"
 terms_notes: "Terms section 5 text permits 'a private tunnel only you use', but the platform stopped the service minutes after it went live (2026-12-01) as disallowed proxy/tunnel software. The enforcement action contradicts the text; the action is what counts."
 status: closed (enforced)
+verification: "Deployed by us, then stopped by the platform (2026-12-01)"
 source:
   - https://getvoroa.com
 last_verified: "2026-12-01"

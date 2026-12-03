@@ -9,6 +9,7 @@ signup: Email only; no card
 expiry: "Not applicable — account deactivated by the platform"
 terms_notes: "Node deployed and verified 2026-12-01 (exit 5.135.232.192, Paris/Roubaix, OVH). Account deactivated on 2026-12-02 evening ('This account is deactivated. Contact Royat Deploy support.'). Do not re-register."
 status: closed (enforced)
+verification: "Deployed and verified by us, then enforced (2026-12-01-02)"
 source:
   - https://royat.io
 last_verified: "2026-12-02"

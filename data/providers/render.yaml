@@ -9,6 +9,7 @@ signup: Email only to register; card required at deploy time
 expiry: "No stated expiry for the free tier"
 terms_notes: "Deploy is blocked by a card wall ('Add Card' dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule."
 status: active (card required in practice)
+verification: "Deploy attempted by us; blocked by a card wall (2026-12-02)"
 source:
   - https://render.com
 last_verified: "2026-12-02"

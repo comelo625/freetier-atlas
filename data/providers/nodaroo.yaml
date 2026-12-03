@@ -10,6 +10,7 @@ signup: "Sign-in via Discord ('Continue with Discord')"
 expiry: "Not recorded"
 terms_notes: "Terms are silent on proxy/VPN/tunnel use. Provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the Discord sign-in redirect failed on mobile the same day."
 status: active (unstable)
+verification: "Attempted by us; blocked by bot checks (2026-12-03)"
 source:
   - https://free.nodaroo.com
 last_verified: "2026-12-03"

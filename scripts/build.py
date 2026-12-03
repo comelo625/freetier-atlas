@@ -54,6 +54,7 @@ def card(p):
     return f"""  <article class="card" data-text="{esc(search_text)}">
     <h2><a href="{esc(p['url'])}">{esc(p['name'])}</a></h2>
     <p class="meta"><span class="label">Status:</span> {esc(p.get('status', ''))}</p>
+    <p class="meta"><span class="label">Verification:</span> {esc(p.get('verification', ''))}</p>
     <p class="meta"><span class="label">Type:</span> {esc(p.get('type', ''))} · <span class="label">Cost:</span> {esc(p.get('cost', ''))}</p>
     <p class="meta"><span class="label">Resources:</span> {esc(p.get('resources', ''))}</p>
     <p class="meta"><span class="label">Regions:</span> {esc(regions)}</p>
@@ -76,7 +77,19 @@ def build():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FreeTier Atlas — an open directory of free-tier hosting</title>
 <meta name="description" content="An open, sourced directory of free-tier cloud hosting offers. Verified facts, not marketing claims. No ads, no tracking.">
+<meta name="theme-color" content="#ffffff">
 <style>
+  html {{ -webkit-text-size-adjust: 100%; }}
+  body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.55; overflow-wrap: break-word; }}
+  .card h2 a, .meta a {{ overflow-wrap: anywhere; word-break: break-word; }}
+  .terms {{ overflow-wrap: break-word; }}
+  @media (max-width: 560px) {{
+    body {{ padding: 16px 12px; }}
+    h1 {{ font-size: 24px; }}
+    .card {{ padding: 14px; }}
+    .card h2 {{ font-size: 18px; }}
+    input[type="search"] {{ font-size: 16px; }}
+  }}
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.55; }}
   header {{ border-bottom: 1px solid #ddd; padding-bottom: 16px; margin-bottom: 24px; }}
   h1 {{ margin: 0 0 4px; font-size: 28px; }}

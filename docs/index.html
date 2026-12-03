@@ -5,7 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FreeTier Atlas — an open directory of free-tier hosting</title>
 <meta name="description" content="An open, sourced directory of free-tier cloud hosting offers. Verified facts, not marketing claims. No ads, no tracking.">
+<meta name="theme-color" content="#ffffff">
 <style>
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.55; overflow-wrap: break-word; }
+  .card h2 a, .meta a { overflow-wrap: anywhere; word-break: break-word; }
+  .terms { overflow-wrap: break-word; }
+  @media (max-width: 560px) {
+    body { padding: 16px 12px; }
+    h1 { font-size: 24px; }
+    .card { padding: 14px; }
+    .card h2 { font-size: 18px; }
+    input[type="search"] { font-size: 16px; }
+  }
   body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.55; }
   header { border-bottom: 1px solid #ddd; padding-bottom: 16px; margin-bottom: 24px; }
   h1 { margin: 0 0 4px; font-size: 28px; }
@@ -26,15 +38,29 @@
 <header>
   <h1>FreeTier Atlas</h1>
   <p class="tagline">An open, sourced directory of free-tier cloud hosting — verified facts, not marketing claims. No ads, no tracking, no affiliate links.</p>
-  <span class="status">Status: early development — 6 providers listed so far. Corrections welcome.</span>
+  <span class="status">Status: early development — 9 providers listed so far. Corrections welcome.</span>
 </header>
 
 <input type="search" id="q" placeholder="Search providers, regions, e.g. card, Tokyo…" oninput="filterCards()">
 
 <main id="list">
+  <article class="card" data-text="faable free app hosting (paas) €0, permanent free plan, no card required eu (apps and data hosted in the eu) active free apps sleep after 30 minutes idle and wake on request. a daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. commercial use is allowed on the free plan.">
+    <h2><a href="https://faable.com">Faable</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-04); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> €0, permanent free plan, no card required</p>
+    <p class="meta"><span class="label">Resources:</span> Free tier: up to 3 projects per account; apps run on bi.xs (0.6 vCPU, 512 MB); managed Node, Python and PHP buildpacks only (no Dockerfile on free); up to 60 GiB-hours of compute per month; 10 GB egress per month; 50 deployments per day</p>
+    <p class="meta"><span class="label">Regions:</span> EU (apps and data hosted in the EU)</p>
+    <p class="meta"><span class="label">Signup:</span> Git account sign-up; no card</p>
+    <p class="meta"><span class="label">Expiry:</span> No expiry (permanent free plan)</p>
+    <p class="terms"><span class="label">Terms note:</span> Free apps sleep after 30 minutes idle and wake on request. A daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. Commercial use is allowed on the free plan.</p>
+    <p class="meta">Source: <a href="https://faable.com/docs/deploy/pricing">https://faable.com/docs/deploy/pricing</a> · Last verified: 2026-12-04</p>
+  </article>
+
   <article class="card" data-text="hoody free computer (vps-like) $0, no card required helsinki, fi, gravelines, fr, sydney, au, beauharnois, ca, falkenstein, de, singapore, sg (unavailable at signup, 2026-12-02: &#x27;no room right now&#x27;) active aup 4.5(b) allows a private authenticated vpn/proxy/tunnel endpoint for personal use only. written confirmation from hoody support received 2026-12-02. free machines share ips; abuse reports may lead to a pause for inspection.">
     <h2><a href="https://hoody.com">Hoody</a></h2>
     <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Deployed and tested by us (2026-12-03)</p>
     <p class="meta"><span class="label">Type:</span> Free computer (VPS-like) · <span class="label">Cost:</span> $0, no card required</p>
     <p class="meta"><span class="label">Resources:</span> 3 computers share 2 vCPU / 3 GB RAM / 20 GB disk; 10 Mbps each way; no traffic quota</p>
     <p class="meta"><span class="label">Regions:</span> Helsinki, FI, Gravelines, FR, Sydney, AU, Beauharnois, CA, Falkenstein, DE, Singapore, SG (unavailable at signup, 2026-12-02: &#x27;no room right now&#x27;)</p>
@@ -44,9 +70,36 @@
     <p class="meta">Source: <a href="https://hoody.com">https://hoody.com</a> · Hoody Support email, 2026-12-02 · Last verified: 2026-12-03</p>
   </article>
 
+  <article class="card" data-text="lixev free app hosting (paas) free start offered (&#x27;start for free&#x27;); pricing details not shown on the homepage tashkent, uzbekistan (airnet data centre, tier iii) active terms silent on proxy/vpn/tunnel use (2026-11-30 check).">
+    <h2><a href="https://lixev.uz">Lixev</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Homepage reviewed 2026-12-04; free-terms details from the 2026-11-30 check; not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> Free start offered (&#x27;Start for free&#x27;); pricing details not shown on the homepage</p>
+    <p class="meta"><span class="label">Resources:</span> Smallest tier: 0.1 vCPU, 1 GB RAM, 1.2 GB SSD; 2 workspaces, 2 domains, free SSL; PostgreSQL, MySQL, Redis; Git/Docker deploy</p>
+    <p class="meta"><span class="label">Regions:</span> Tashkent, Uzbekistan (Airnet data centre, TIER III)</p>
+    <p class="meta"><span class="label">Signup:</span> Sign-up details not recorded</p>
+    <p class="meta"><span class="label">Expiry:</span> Free-period length not confirmed on this check; an earlier check (2026-11-30) found one free month, then shutdown with data deleted after 15 days</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms silent on proxy/VPN/tunnel use (2026-11-30 check).</p>
+    <p class="meta">Source: <a href="https://lixev.uz">https://lixev.uz</a> · Last verified: 2026-12-04</p>
+  </article>
+
+  <article class="card" data-text="vibenest free container hosting (paas) $0, no card required, no expiry not recorded active terms ban only &#x27;public open proxies/vpn exits&#x27;. a personal authenticated node is not literally a public exit, but this has not been confirmed with the provider.">
+    <h2><a href="https://vibenest.net">VibeNest</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-04); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free container hosting (PaaS) · <span class="label">Cost:</span> $0, no card required, no expiry</p>
+    <p class="meta"><span class="label">Resources:</span> Free tier: 256 MB RAM, 0.5 vCPU, 4 GB SSD; one free server per account; Auto-SSL + subdomain</p>
+    <p class="meta"><span class="label">Regions:</span> Not recorded</p>
+    <p class="meta"><span class="label">Signup:</span> GitHub deploy; signup details not recorded</p>
+    <p class="meta"><span class="label">Expiry:</span> No expiry (permanent free tier)</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms ban only &#x27;public open proxies/VPN exits&#x27;. A personal authenticated node is not literally a public exit, but this has not been confirmed with the provider.</p>
+    <p class="meta">Source: <a href="https://www.vibenest.net/pricing">https://www.vibenest.net/pricing</a> · Last verified: 2026-12-04</p>
+  </article>
+
   <article class="card" data-text="altare free cloud server (app platform) $0, no card required tokyo, jp (jp-tyo01 — frequently no capacity), stockholm, se, singapore, sg (sg-sgp — listed on status page only) active (capacity-limited) terms ban running public proxies/vpns. whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from altare.">
     <h2><a href="https://altare.gg">Altare</a></h2>
     <p class="meta"><span class="label">Status:</span> active (capacity-limited)</p>
+    <p class="meta"><span class="label">Verification:</span> Registered and tested by us; server creation failed on capacity (2026-12-03)</p>
     <p class="meta"><span class="label">Type:</span> Free cloud server (app platform) · <span class="label">Cost:</span> $0, no card required</p>
     <p class="meta"><span class="label">Resources:</span> Always Free: 4 GiB memory, 125% CPU, 20 GiB disk, 1 app slot; plus U3 storage 10 GB, KV 1 GB, 1 database each (256 MB), 10 edge functions, 2 tunnels</p>
     <p class="meta"><span class="label">Regions:</span> Tokyo, JP (jp-tyo01 — frequently no capacity), Stockholm, SE, Singapore, SG (sg-sgp — listed on status page only)</p>
@@ -59,6 +112,7 @@
   <article class="card" data-text="nodaroo free vps $0; a public ipv4 costs credits (about $2.50) — the free tier is ipv6-only united states, amsterdam, nl (no japan or singapore) active (unstable) terms are silent on proxy/vpn/tunnel use. provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the discord sign-in redirect failed on mobile the same day.">
     <h2><a href="https://free.nodaroo.com">Nodaroo</a></h2>
     <p class="meta"><span class="label">Status:</span> active (unstable)</p>
+    <p class="meta"><span class="label">Verification:</span> Attempted by us; blocked by bot checks (2026-12-03)</p>
     <p class="meta"><span class="label">Type:</span> Free VPS · <span class="label">Cost:</span> $0; a public IPv4 costs credits (about $2.50) — the free tier is IPv6-only</p>
     <p class="meta"><span class="label">Resources:</span> Free VPS; exact specifications not recorded in our check</p>
     <p class="meta"><span class="label">Regions:</span> United States, Amsterdam, NL (no Japan or Singapore)</p>
@@ -71,6 +125,7 @@
   <article class="card" data-text="royat free app hosting (paas) $0, no card required france (paris/roubaix, ovh) closed (enforced) node deployed and verified 2026-12-01 (exit 5.135.232.192, paris/roubaix, ovh). account deactivated on 2026-12-02 evening (&#x27;this account is deactivated. contact royat deploy support.&#x27;). do not re-register.">
     <h2><a href="https://royat.io">Royat</a></h2>
     <p class="meta"><span class="label">Status:</span> closed (enforced)</p>
+    <p class="meta"><span class="label">Verification:</span> Deployed and verified by us, then enforced (2026-12-01-02)</p>
     <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> $0, no card required</p>
     <p class="meta"><span class="label">Resources:</span> Free plan: 1 app + 1 database, 256 MB RAM / 0.25 CPU</p>
     <p class="meta"><span class="label">Regions:</span> France (Paris/Roubaix, OVH)</p>
@@ -83,6 +138,7 @@
   <article class="card" data-text="voroa free app hosting (paas) $0, no card required not recorded closed (enforced) terms section 5 text permits &#x27;a private tunnel only you use&#x27;, but the platform stopped the service minutes after it went live (2026-12-01) as disallowed proxy/tunnel software. the enforcement action contradicts the text; the action is what counts.">
     <h2><a href="https://getvoroa.com">Voroa</a></h2>
     <p class="meta"><span class="label">Status:</span> closed (enforced)</p>
+    <p class="meta"><span class="label">Verification:</span> Deployed by us, then stopped by the platform (2026-12-01)</p>
     <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> $0, no card required</p>
     <p class="meta"><span class="label">Resources:</span> Free tier; exact specifications not recorded in our check</p>
     <p class="meta"><span class="label">Regions:</span> Not recorded</p>
@@ -95,6 +151,7 @@
   <article class="card" data-text="render free web service (paas) $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold multiple regions (account-based) active (card required in practice) deploy is blocked by a card wall (&#x27;add card&#x27; dialog, $1 temporary authorization hold). verified 2026-12-02: no card was entered, no service was created. effectively unusable under a no-card rule.">
     <h2><a href="https://render.com">Render</a></h2>
     <p class="meta"><span class="label">Status:</span> active (card required in practice)</p>
+    <p class="meta"><span class="label">Verification:</span> Deploy attempted by us; blocked by a card wall (2026-12-02)</p>
     <p class="meta"><span class="label">Type:</span> Free web service (PaaS) · <span class="label">Cost:</span> $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold</p>
     <p class="meta"><span class="label">Resources:</span> Free web service tier (sleeps after inactivity)</p>
     <p class="meta"><span class="label">Regions:</span> Multiple regions (account-based)</p>

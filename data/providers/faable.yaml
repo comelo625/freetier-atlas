@@ -1,0 +1,15 @@
+name: Faable
+url: https://faable.com
+type: Free app hosting (PaaS)
+cost: "€0, permanent free plan, no card required"
+resources: "Free tier: up to 3 projects per account; apps run on bi.xs (0.6 vCPU, 512 MB); managed Node, Python and PHP buildpacks only (no Dockerfile on free); up to 60 GiB-hours of compute per month; 10 GB egress per month; 50 deployments per day"
+regions:
+  - EU (apps and data hosted in the EU)
+signup: "Git account sign-up; no card"
+expiry: "No expiry (permanent free plan)"
+terms_notes: "Free apps sleep after 30 minutes idle and wake on request. A daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. Commercial use is allowed on the free plan."
+status: active
+verification: "Docs and pricing reviewed (2026-12-04); not deployed by us"
+source:
+  - https://faable.com/docs/deploy/pricing
+last_verified: "2026-12-04"

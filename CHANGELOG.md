@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to FreeTier Atlas, in reverse chronological order. Only
+real, completed work is listed — no planned or projected items.
+
+## 2026-12-04
+
+- Added 3 providers: VibeNest, Faable, Lixev (9 providers total).
+- Mobile layout improvements: no horizontal overflow on narrow screens,
+  better text wrapping for long links, and a 16px search box so iOS does not
+  zoom on focus.
+- README rewritten: live site link, how to use the directory, verification
+  policy, and roadmap.
+- Added a `verification` field to every provider entry, stating how each fact
+  was checked (deployed by us vs docs reviewed).
+
+## 2026-12-03
+
+- Initial release: 6 providers (Hoody, Altare, Nodaroo, Royat, Voroa,
+  Render).
+- Site published on GitHub Pages at
+  https://comelo625.github.io/freetier-atlas/.
+- GoatCounter visitor statistics added (privacy-friendly, no personal data).
