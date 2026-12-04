@@ -3,6 +3,13 @@
 All notable changes to FreeTier Atlas, in reverse chronological order. Only
 real, completed work is listed — no planned or projected items.
 
+## 2026-12-04
+
+- Altare entry corrected: server was created 2026-12-04 (Singapore,
+  sg-sgp05) and is Stopped — starting requires Discord linking, which is
+  blocked because the Discord account is already linked to an older Altare
+  account; support emailed, awaiting reply.
+
 ## 2026-12-03
 
 - Added 3 providers: VibeNest, Faable, Lixev (9 providers total).
