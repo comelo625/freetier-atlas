@@ -3,6 +3,17 @@
 All notable changes to FreeTier Atlas, in reverse chronological order. Only
 real, completed work is listed — no planned or projected items.
 
+## 2026-12-07
+
+- Added 3 providers: Oracle Cloud Free Tier, Fly.io, Serv00 (12 providers
+  total). All facts verified against official pricing/docs/terms pages;
+  none deployed by us.
+- Serv00 terms explicitly forbid proxy, VPN and tunneling software — listed
+  as a hosting entry only, not usable as a node.
+- Re-checked Render: free-tier terms unchanged (15-minute spin-down, 750
+  free instance hours/month, free Postgres expires after 30 days);
+  last_verified updated.
+
 ## 2026-12-04
 
 - Altare entry corrected: server was created 2026-12-04 (Singapore,

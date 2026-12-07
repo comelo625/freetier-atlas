@@ -2,14 +2,15 @@ name: Render
 url: https://render.com
 type: Free web service (PaaS)
 cost: "$0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold"
-resources: "Free web service tier (sleeps after inactivity)"
+resources: "Free web service tier: spins down after 15 min idle, ~1 min spin-up; 750 free instance hours per workspace per calendar month; no persistent disk, single instance, no SSH; free Postgres 1 GB, expires 30 days after creation; free Key Value in-memory only"
 regions:
   - Multiple regions (account-based)
 signup: Email only to register; card required at deploy time
-expiry: "No stated expiry for the free tier"
-terms_notes: "Deploy is blocked by a card wall ('Add Card' dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule."
+expiry: "No stated expiry for the free tier; free Postgres expires 30 days after creation"
+terms_notes: "Deploy is blocked by a card wall ('Add Card' dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule. Free-tier limits re-confirmed against official docs 2026-12-07 (15-min spin-down, 750 instance hours/month, free Postgres 30-day expiry) — unchanged."
 status: active (card required in practice)
-verification: "Deploy attempted by us; blocked by a card wall (2026-12-02)"
+verification: "Deploy attempted by us; blocked by a card wall (2026-12-02). Free-tier limits re-checked against official docs 2026-12-07"
 source:
   - https://render.com
-last_verified: "2026-12-02"
+  - https://render.com/docs/free
+last_verified: "2026-12-07"

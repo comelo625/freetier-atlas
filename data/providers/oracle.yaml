@@ -1,0 +1,16 @@
+name: Oracle Cloud Free Tier
+url: https://www.oracle.com/cloud/free/
+type: Free cloud VPS (Always Free)
+cost: "$0 Always Free; US$300 trial credit for 30 days; credit/debit card required at signup for identity verification (temporary authorization hold, no charge)"
+resources: "Always Free: 2x AMD VM.Standard.E2.1.Micro (1/8 OCPU, 1 GB RAM each); Ampere A1 Arm up to 2 OCPUs / 12 GB total (1,500 OCPU hours + 9,000 GB hours/month); 200 GB block storage; 20 GB object storage; 10 TB outbound data/month; 2 Autonomous AI Databases (1 OCPU, 20 GB each); 1 flexible load balancer"
+regions:
+  - "Home region chosen at sign-up; Always Free available in all regions where commercial OCI service is available"
+signup: "Card required for identity verification; one free account per person; phone number also required at signup"
+expiry: "Always Free resources have no end date (for the life of the account); US$300 trial credit expires after 30 days"
+terms_notes: "Always Free compute must be created in the home region. Idle Always Free instances may be reclaimed if, over 7 days, 95th-percentile CPU < 20%, network < 20%, and (A1 shapes) memory < 20%. Accounts idle 30+ days may be deemed abandoned. Arm (A1) capacity is often unavailable ('out of host capacity'). No explicit proxy/VPN ban found in the Free Tier FAQ or Always Free docs read on this check."
+status: active
+verification: "Docs and pricing reviewed (2026-12-07); not deployed by us"
+source:
+  - https://www.oracle.com/cloud/free/
+  - https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm
+last_verified: "2026-12-07"

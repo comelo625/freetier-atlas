@@ -38,7 +38,7 @@
 <header>
   <h1>FreeTier Atlas</h1>
   <p class="tagline">An open, sourced directory of free-tier cloud hosting — verified facts, not marketing claims. No ads, no tracking, no affiliate links.</p>
-  <span class="status">Status: early development — 9 providers listed so far. Corrections welcome.</span>
+  <span class="status">Status: early development — 12 providers listed so far. Corrections welcome.</span>
 </header>
 
 <input type="search" id="q" placeholder="Search providers, regions, e.g. card, Tokyo…" oninput="filterCards()">
@@ -55,6 +55,19 @@
     <p class="meta"><span class="label">Expiry:</span> No expiry (permanent free plan)</p>
     <p class="terms"><span class="label">Terms note:</span> Free apps sleep after 30 minutes idle and wake on request. A daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. Commercial use is allowed on the free plan.</p>
     <p class="meta">Source: <a href="https://faable.com/docs/deploy/pricing">https://faable.com/docs/deploy/pricing</a> · Last verified: 2026-12-03</p>
+  </article>
+
+  <article class="card" data-text="fly.io free app hosting (paas, firecracker microvms) free plan: $1 one-time credit, no card, expires after 7 days; with a card, $5 of usage every month. going over $5 auto-moves the org to pay as you go and bills the whole month from the first cent not recorded — docs do not list free-plan regions (pricing examples use ashburn iad and secaucus ewr) active terms of service (effective 2026-04-29) read 2026-12-07: no proxy/vpn ban in the tos itself; acceptable use policy not re-read on this check, so proxy/vpn status is unconfirmed. note: exceeding the $5 allowance does not just bill the overage — the whole month is billed at standard pay as you go rates.">
+    <h2><a href="https://fly.io">Fly.io</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-07); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS, Firecracker microVMs) · <span class="label">Cost:</span> Free plan: $1 one-time credit, no card, expires after 7 days; with a card, $5 of usage every month. Going over $5 auto-moves the org to Pay As You Go and bills the whole month from the first cent</p>
+    <p class="meta"><span class="label">Resources:</span> Free plan limits: up to 3 shared-CPU Machines (no performance Machines), volumes up to 5 GB each, up to 3 Sprites, 1 Managed Postgres cluster on the $4 Developer plan; shared IPv4 + IPv6 included, first 10 single-hostname SSL certificates free. Cheapest always-on Machine (shared-cpu-1x, 256 MB) costs about $2.19/month, inside the $5 allowance</p>
+    <p class="meta"><span class="label">Regions:</span> Not recorded — docs do not list free-plan regions (pricing examples use Ashburn iad and Secaucus ewr)</p>
+    <p class="meta"><span class="label">Signup:</span> No card needed to start ($1 credit); a card is required to unlock the $5/month allowance; one member only on the Free plan</p>
+    <p class="meta"><span class="label">Expiry:</span> Free plan does not expire; the $1 no-card credit expires after 7 days; the $5 allowance renews on the 1st of every month</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms of Service (effective 2026-04-29) read 2026-12-07: no proxy/VPN ban in the ToS itself; Acceptable Use Policy not re-read on this check, so proxy/VPN status is unconfirmed. Note: exceeding the $5 allowance does not just bill the overage — the whole month is billed at standard Pay As You Go rates.</p>
+    <p class="meta">Source: <a href="https://docs.fly.io/about/free-plan">https://docs.fly.io/about/free-plan</a> · <a href="https://fly.io/legal/">https://fly.io/legal/</a> · Last verified: 2026-12-07</p>
   </article>
 
   <article class="card" data-text="hoody free computer (vps-like) $0, no card required helsinki, fi, gravelines, fr, sydney, au, beauharnois, ca, falkenstein, de, singapore, sg (unavailable at signup, 2026-12-02: &#x27;no room right now&#x27;) active aup 4.5(b) allows a private authenticated vpn/proxy/tunnel endpoint for personal use only. written confirmation from hoody support received 2026-12-02. free machines share ips; abuse reports may lead to a pause for inspection.">
@@ -81,6 +94,32 @@
     <p class="meta"><span class="label">Expiry:</span> Free-period length not confirmed on this check; an earlier check (2026-11-30) found one free month, then shutdown with data deleted after 15 days</p>
     <p class="terms"><span class="label">Terms note:</span> Terms silent on proxy/VPN/tunnel use (2026-11-30 check).</p>
     <p class="meta">Source: <a href="https://lixev.uz">https://lixev.uz</a> · Last verified: 2026-12-03</p>
+  </article>
+
+  <article class="card" data-text="oracle cloud free tier free cloud vps (always free) $0 always free; us$300 trial credit for 30 days; credit/debit card required at signup for identity verification (temporary authorization hold, no charge) home region chosen at sign-up; always free available in all regions where commercial oci service is available active always free compute must be created in the home region. idle always free instances may be reclaimed if, over 7 days, 95th-percentile cpu &lt; 20%, network &lt; 20%, and (a1 shapes) memory &lt; 20%. accounts idle 30+ days may be deemed abandoned. arm (a1) capacity is often unavailable (&#x27;out of host capacity&#x27;). no explicit proxy/vpn ban found in the free tier faq or always free docs read on this check.">
+    <h2><a href="https://www.oracle.com/cloud/free/">Oracle Cloud Free Tier</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-07); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free cloud VPS (Always Free) · <span class="label">Cost:</span> $0 Always Free; US$300 trial credit for 30 days; credit/debit card required at signup for identity verification (temporary authorization hold, no charge)</p>
+    <p class="meta"><span class="label">Resources:</span> Always Free: 2x AMD VM.Standard.E2.1.Micro (1/8 OCPU, 1 GB RAM each); Ampere A1 Arm up to 2 OCPUs / 12 GB total (1,500 OCPU hours + 9,000 GB hours/month); 200 GB block storage; 20 GB object storage; 10 TB outbound data/month; 2 Autonomous AI Databases (1 OCPU, 20 GB each); 1 flexible load balancer</p>
+    <p class="meta"><span class="label">Regions:</span> Home region chosen at sign-up; Always Free available in all regions where commercial OCI service is available</p>
+    <p class="meta"><span class="label">Signup:</span> Card required for identity verification; one free account per person; phone number also required at signup</p>
+    <p class="meta"><span class="label">Expiry:</span> Always Free resources have no end date (for the life of the account); US$300 trial credit expires after 30 days</p>
+    <p class="terms"><span class="label">Terms note:</span> Always Free compute must be created in the home region. Idle Always Free instances may be reclaimed if, over 7 days, 95th-percentile CPU &lt; 20%, network &lt; 20%, and (A1 shapes) memory &lt; 20%. Accounts idle 30+ days may be deemed abandoned. Arm (A1) capacity is often unavailable (&#x27;out of host capacity&#x27;). No explicit proxy/VPN ban found in the Free Tier FAQ or Always Free docs read on this check.</p>
+    <p class="meta">Source: <a href="https://www.oracle.com/cloud/free/">https://www.oracle.com/cloud/free/</a> · <a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm">https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm</a> · Last verified: 2026-12-07</p>
+  </article>
+
+  <article class="card" data-text="serv00 free shared hosting with ssh (freebsd) $0 — terms §3: all services on serv00.com are free; no credit card requirement stated on the official pages european union active terms §7 explicitly forbids proxy software, vpn and tunneling software (also fastdownload, alist, nezha, hikka) — not usable as a node; listed here as a hosting directory entry only. terms §17 reserves the right to block or delete accounts without giving a reason. forum-only support, no sla.">
+    <h2><a href="https://www.serv00.com/">Serv00</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-07); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free shared hosting with SSH (FreeBSD) · <span class="label">Cost:</span> $0 — Terms §3: all services on serv00.com are free; no credit card requirement stated on the official pages</p>
+    <p class="meta"><span class="label">Resources:</span> 3 GB SSD storage, 512 MB RAM, unlimited monthly transfer, up to 100 websites, 16 databases (10 MySQL, 3 PostgreSQL, 3 MongoDB), SSH access, 3 TCP/UDP ports, 15 system processes, 3 Git/SVN/HG repositories, 3 PHP interpreters, daily backups kept 7 days, free subdomain login.serv00.net, no ads</p>
+    <p class="meta"><span class="label">Regions:</span> European Union</p>
+    <p class="meta"><span class="label">Signup:</span> Email registration via the site; no card mentioned on official pages; registration was open at check time (counter 167675/170000)</p>
+    <p class="meta"><span class="label">Expiry:</span> No stated end date, but an account not logged in via DevilWEB or SSH for 90 days is automatically removed with no data recovery (Terms §13)</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms §7 EXPLICITLY forbids proxy software, VPN and tunneling software (also fastdownload, Alist, Nezha, Hikka) — not usable as a node; listed here as a hosting directory entry only. Terms §17 reserves the right to block or delete accounts without giving a reason. Forum-only support, no SLA.</p>
+    <p class="meta">Source: <a href="https://www.serv00.com/">https://www.serv00.com/</a> · <a href="https://www.serv00.com/terms-of-service/">https://www.serv00.com/terms-of-service/</a> · Last verified: 2026-12-07</p>
   </article>
 
   <article class="card" data-text="vibenest free container hosting (paas) $0, no card required, no expiry not recorded active terms ban only &#x27;public open proxies/vpn exits&#x27;. a personal authenticated node is not literally a public exit, but this has not been confirmed with the provider.">
@@ -148,17 +187,17 @@
     <p class="meta">Source: <a href="https://altare.gg">https://altare.gg</a> · <a href="https://console.altare.gg">https://console.altare.gg</a> · Last verified: 2026-12-04</p>
   </article>
 
-  <article class="card" data-text="render free web service (paas) $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold multiple regions (account-based) active (card required in practice) deploy is blocked by a card wall (&#x27;add card&#x27; dialog, $1 temporary authorization hold). verified 2026-12-02: no card was entered, no service was created. effectively unusable under a no-card rule.">
+  <article class="card" data-text="render free web service (paas) $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold multiple regions (account-based) active (card required in practice) deploy is blocked by a card wall (&#x27;add card&#x27; dialog, $1 temporary authorization hold). verified 2026-12-02: no card was entered, no service was created. effectively unusable under a no-card rule. free-tier limits re-confirmed against official docs 2026-12-07 (15-min spin-down, 750 instance hours/month, free postgres 30-day expiry) — unchanged.">
     <h2><a href="https://render.com">Render</a></h2>
     <p class="meta"><span class="label">Status:</span> active (card required in practice)</p>
-    <p class="meta"><span class="label">Verification:</span> Deploy attempted by us; blocked by a card wall (2026-12-02)</p>
+    <p class="meta"><span class="label">Verification:</span> Deploy attempted by us; blocked by a card wall (2026-12-02). Free-tier limits re-checked against official docs 2026-12-07</p>
     <p class="meta"><span class="label">Type:</span> Free web service (PaaS) · <span class="label">Cost:</span> $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold</p>
-    <p class="meta"><span class="label">Resources:</span> Free web service tier (sleeps after inactivity)</p>
+    <p class="meta"><span class="label">Resources:</span> Free web service tier: spins down after 15 min idle, ~1 min spin-up; 750 free instance hours per workspace per calendar month; no persistent disk, single instance, no SSH; free Postgres 1 GB, expires 30 days after creation; free Key Value in-memory only</p>
     <p class="meta"><span class="label">Regions:</span> Multiple regions (account-based)</p>
     <p class="meta"><span class="label">Signup:</span> Email only to register; card required at deploy time</p>
-    <p class="meta"><span class="label">Expiry:</span> No stated expiry for the free tier</p>
-    <p class="terms"><span class="label">Terms note:</span> Deploy is blocked by a card wall (&#x27;Add Card&#x27; dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule.</p>
-    <p class="meta">Source: <a href="https://render.com">https://render.com</a> · Last verified: 2026-12-02</p>
+    <p class="meta"><span class="label">Expiry:</span> No stated expiry for the free tier; free Postgres expires 30 days after creation</p>
+    <p class="terms"><span class="label">Terms note:</span> Deploy is blocked by a card wall (&#x27;Add Card&#x27; dialog, $1 temporary authorization hold). Verified 2026-12-02: no card was entered, no service was created. Effectively unusable under a no-card rule. Free-tier limits re-confirmed against official docs 2026-12-07 (15-min spin-down, 750 instance hours/month, free Postgres 30-day expiry) — unchanged.</p>
+    <p class="meta">Source: <a href="https://render.com">https://render.com</a> · <a href="https://render.com/docs/free">https://render.com/docs/free</a> · Last verified: 2026-12-07</p>
   </article>
 </main>
 
@@ -173,7 +212,7 @@
 </section>
 
 <footer>
-  FreeTier Atlas — code MIT, data CC BY 4.0. Last updated: 2026-12-04.<br>
+  FreeTier Atlas — code MIT, data CC BY 4.0. Last updated: 2026-12-07.<br>
   Infrastructure partner: (none yet — this space is reserved for a future sponsor, by agreement.)
 </footer>
 

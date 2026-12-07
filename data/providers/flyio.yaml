@@ -1,0 +1,16 @@
+name: Fly.io
+url: https://fly.io
+type: Free app hosting (PaaS, Firecracker microVMs)
+cost: "Free plan: $1 one-time credit, no card, expires after 7 days; with a card, $5 of usage every month. Going over $5 auto-moves the org to Pay As You Go and bills the whole month from the first cent"
+resources: "Free plan limits: up to 3 shared-CPU Machines (no performance Machines), volumes up to 5 GB each, up to 3 Sprites, 1 Managed Postgres cluster on the $4 Developer plan; shared IPv4 + IPv6 included, first 10 single-hostname SSL certificates free. Cheapest always-on Machine (shared-cpu-1x, 256 MB) costs about $2.19/month, inside the $5 allowance"
+regions:
+  - "Not recorded — docs do not list free-plan regions (pricing examples use Ashburn iad and Secaucus ewr)"
+signup: "No card needed to start ($1 credit); a card is required to unlock the $5/month allowance; one member only on the Free plan"
+expiry: "Free plan does not expire; the $1 no-card credit expires after 7 days; the $5 allowance renews on the 1st of every month"
+terms_notes: "Terms of Service (effective 2026-04-29) read 2026-12-07: no proxy/VPN ban in the ToS itself; Acceptable Use Policy not re-read on this check, so proxy/VPN status is unconfirmed. Note: exceeding the $5 allowance does not just bill the overage — the whole month is billed at standard Pay As You Go rates."
+status: active
+verification: "Docs and pricing reviewed (2026-12-07); not deployed by us"
+source:
+  - https://docs.fly.io/about/free-plan
+  - https://fly.io/legal/
+last_verified: "2026-12-07"

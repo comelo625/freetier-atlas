@@ -1,0 +1,16 @@
+name: Serv00
+url: https://www.serv00.com/
+type: Free shared hosting with SSH (FreeBSD)
+cost: "$0 — Terms §3: all services on serv00.com are free; no credit card requirement stated on the official pages"
+resources: "3 GB SSD storage, 512 MB RAM, unlimited monthly transfer, up to 100 websites, 16 databases (10 MySQL, 3 PostgreSQL, 3 MongoDB), SSH access, 3 TCP/UDP ports, 15 system processes, 3 Git/SVN/HG repositories, 3 PHP interpreters, daily backups kept 7 days, free subdomain login.serv00.net, no ads"
+regions:
+  - European Union
+signup: "Email registration via the site; no card mentioned on official pages; registration was open at check time (counter 167675/170000)"
+expiry: "No stated end date, but an account not logged in via DevilWEB or SSH for 90 days is automatically removed with no data recovery (Terms §13)"
+terms_notes: "Terms §7 EXPLICITLY forbids proxy software, VPN and tunneling software (also fastdownload, Alist, Nezha, Hikka) — not usable as a node; listed here as a hosting directory entry only. Terms §17 reserves the right to block or delete accounts without giving a reason. Forum-only support, no SLA."
+status: active
+verification: "Docs and pricing reviewed (2026-12-07); not deployed by us"
+source:
+  - https://www.serv00.com/
+  - https://www.serv00.com/terms-of-service/
+last_verified: "2026-12-07"
