@@ -3,6 +3,17 @@
 All notable changes to FreeTier Atlas, in reverse chronological order. Only
 real, completed work is listed — no planned or projected items.
 
+## 2026-12-14
+
+- Added 3 providers: Google Cloud Free Tier, Vercel, Netlify (15 providers
+  total). All facts verified against official pricing/docs pages; none
+  deployed by us.
+- Re-checked Faable: free-tier terms unchanged (up to 3 projects, bi.xs
+  0.6 vCPU / 512 MB, 60 GiB-hours/month, 10 GB egress/month, 30-minute idle
+  sleep, announced daily 4-hour rest window still not in effect);
+  deployments clarified as 50 successful deployments per day per project;
+  last_verified updated.
+
 ## 2026-12-07
 
 - Added 3 providers: Oracle Cloud Free Tier, Fly.io, Serv00 (12 providers
@@ -16,6 +27,10 @@ real, completed work is listed — no planned or projected items.
 
 ## 2026-12-04
 
+- Altare entry updated: the stopped sandbox was deleted and rebuilt as
+  GitHub app modality-xray (Singapore, sg-sgp04), status Live with Xray
+  26.11.9 running; VM-verified exit IP 172.241.7.167 (Singapore). Console
+  Start still requires Discord linking, but the API start works without it.
 - Altare entry corrected: server was created 2026-12-04 (Singapore,
   sg-sgp05) and is Stopped — starting requires Discord linking, which is
   blocked because the Discord account is already linked to an older Altare

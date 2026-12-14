@@ -1,0 +1,15 @@
+name: Vercel
+url: https://vercel.com/pricing
+type: Free app hosting (Hobby plan, PaaS)
+cost: "$0 Hobby plan; Hobby accounts are limited to the usage caps and cannot purchase additional usage"
+resources: "Per month included on Hobby: 100 GB Fast Data Transfer, 1M CDN requests, 10 GB Fast Origin Transfer, 1M Function invocations, 4 hours Fluid Active CPU, 360 GB-hours Fluid Provisioned Memory, 1 GB Blob storage, 5K image transformations, 50K Web Analytics events, 10 GB Deployment Storage, 1 developer seat"
+regions:
+  - "Not recorded — pricing page mentions global Points of Presence and Vercel Regions but does not list Hobby regions"
+signup: "Not recorded — card, phone and KYC requirements were not stated on the pricing page reviewed"
+expiry: "Not recorded — no expiry date stated for the Hobby plan on the pricing page reviewed; included usage is per month"
+terms_notes: "Pricing FAQ states the Hobby plan is free and that Hobby accounts cannot buy additional usage beyond the caps. Commercial-use and proxy/VPN terms were not verified on this check, so both are unconfirmed here."
+status: active
+verification: "Docs and pricing reviewed (2026-12-14); not deployed by us"
+source:
+  - https://vercel.com/pricing
+last_verified: "2026-12-14"

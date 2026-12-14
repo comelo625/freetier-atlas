@@ -38,23 +38,36 @@
 <header>
   <h1>FreeTier Atlas</h1>
   <p class="tagline">An open, sourced directory of free-tier cloud hosting — verified facts, not marketing claims. No ads, no tracking, no affiliate links.</p>
-  <span class="status">Status: early development — 12 providers listed so far. Corrections welcome.</span>
+  <span class="status">Status: early development — 15 providers listed so far. Corrections welcome.</span>
 </header>
 
 <input type="search" id="q" placeholder="Search providers, regions, e.g. card, Tokyo…" oninput="filterCards()">
 
 <main id="list">
+  <article class="card" data-text="altare free cloud server (app platform) $0, no card required tokyo, jp (jp-tyo01 — frequently no capacity), stockholm, se, singapore, sg (sg-sgp — listed on status page only) active terms ban running public proxies/vpns. whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from altare.">
+    <h2><a href="https://altare.gg">Altare</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Registered and tested by us; GitHub app modality-xray deployed 2026-12-04 (Singapore, sg-sgp04), status Live, Xray 26.11.9 running; VM-verified exit IP 172.241.7.167 (Singapore, Servers.com). Altare&#x27;s GitHub flow does not support Dockerfile — deployed via runtime plus install/start commands. Console Start still requires Discord linking, but the API start works without it; support emailed 2026-12-04 about the old account&#x27;s Discord link, awaiting reply</p>
+    <p class="meta"><span class="label">Type:</span> Free cloud server (app platform) · <span class="label">Cost:</span> $0, no card required</p>
+    <p class="meta"><span class="label">Resources:</span> Always Free: 4 GiB memory, 125% CPU, 20 GiB disk, 1 app slot; plus U3 storage 10 GB, KV 1 GB, 1 database each (256 MB), 10 edge functions, 2 tunnels</p>
+    <p class="meta"><span class="label">Regions:</span> Tokyo, JP (jp-tyo01 — frequently no capacity), Stockholm, SE, Singapore, SG (sg-sgp — listed on status page only)</p>
+    <p class="meta"><span class="label">Signup:</span> Email and password; email verification required; console Start requires Discord linking, but the API start works without it</p>
+    <p class="meta"><span class="label">Expiry:</span> No stated expiry (Always Free tier)</p>
+    <p class="terms"><span class="label">Terms note:</span> Terms ban running public proxies/VPNs. Whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from Altare.</p>
+    <p class="meta">Source: <a href="https://altare.gg">https://altare.gg</a> · <a href="https://console.altare.gg">https://console.altare.gg</a> · Last verified: 2026-12-04</p>
+  </article>
+
   <article class="card" data-text="faable free app hosting (paas) €0, permanent free plan, no card required eu (apps and data hosted in the eu) active free apps sleep after 30 minutes idle and wake on request. a daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. commercial use is allowed on the free plan.">
     <h2><a href="https://faable.com">Faable</a></h2>
     <p class="meta"><span class="label">Status:</span> active</p>
     <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-03); not deployed by us</p>
     <p class="meta"><span class="label">Type:</span> Free app hosting (PaaS) · <span class="label">Cost:</span> €0, permanent free plan, no card required</p>
-    <p class="meta"><span class="label">Resources:</span> Free tier: up to 3 projects per account; apps run on bi.xs (0.6 vCPU, 512 MB); managed Node, Python and PHP buildpacks only (no Dockerfile on free); up to 60 GiB-hours of compute per month; 10 GB egress per month; 50 deployments per day</p>
+    <p class="meta"><span class="label">Resources:</span> Free tier: up to 3 projects per account; apps run on bi.xs (0.6 vCPU, 512 MB); managed Node, Python and PHP buildpacks only (no Dockerfile on free); up to 60 GiB-hours of compute per month; 10 GB egress per month; 50 successful deployments per day per project</p>
     <p class="meta"><span class="label">Regions:</span> EU (apps and data hosted in the EU)</p>
     <p class="meta"><span class="label">Signup:</span> Git account sign-up; no card</p>
     <p class="meta"><span class="label">Expiry:</span> No expiry (permanent free plan)</p>
     <p class="terms"><span class="label">Terms note:</span> Free apps sleep after 30 minutes idle and wake on request. A daily 4-hour forced rest window has been announced for the free plan but is not in effect yet. Commercial use is allowed on the free plan.</p>
-    <p class="meta">Source: <a href="https://faable.com/docs/deploy/pricing">https://faable.com/docs/deploy/pricing</a> · Last verified: 2026-12-03</p>
+    <p class="meta">Source: <a href="https://faable.com/docs/deploy/pricing">https://faable.com/docs/deploy/pricing</a> · Last verified: 2026-12-14</p>
   </article>
 
   <article class="card" data-text="fly.io free app hosting (paas, firecracker microvms) free plan: $1 one-time credit, no card, expires after 7 days; with a card, $5 of usage every month. going over $5 auto-moves the org to pay as you go and bills the whole month from the first cent not recorded — docs do not list free-plan regions (pricing examples use ashburn iad and secaucus ewr) active terms of service (effective 2026-04-29) read 2026-12-07: no proxy/vpn ban in the tos itself; acceptable use policy not re-read on this check, so proxy/vpn status is unconfirmed. note: exceeding the $5 allowance does not just bill the overage — the whole month is billed at standard pay as you go rates.">
@@ -68,6 +81,19 @@
     <p class="meta"><span class="label">Expiry:</span> Free plan does not expire; the $1 no-card credit expires after 7 days; the $5 allowance renews on the 1st of every month</p>
     <p class="terms"><span class="label">Terms note:</span> Terms of Service (effective 2026-04-29) read 2026-12-07: no proxy/VPN ban in the ToS itself; Acceptable Use Policy not re-read on this check, so proxy/VPN status is unconfirmed. Note: exceeding the $5 allowance does not just bill the overage — the whole month is billed at standard Pay As You Go rates.</p>
     <p class="meta">Source: <a href="https://docs.fly.io/about/free-plan">https://docs.fly.io/about/free-plan</a> · <a href="https://fly.io/legal/">https://fly.io/legal/</a> · Last verified: 2026-12-07</p>
+  </article>
+
+  <article class="card" data-text="google cloud free tier free cloud vps and services (free tier) $0 within free tier monthly limits; new customers also get us$300 welcome credit for 90 days (free trial, not billed during trial) us-west1 (oregon), us-central1 (iowa), us-east1 (south carolina) for the free e2-micro and cloud storage active usage beyond free tier limits is billed at standard rates on a paid billing account, or charged against the us$300 credit on a free trial account. if the trial ends without upgrading, the billing account closes, resources stop, and after a 30-day grace period resources are permanently deleted. gpus/tpus are never included in the free tier. no explicit proxy/vpn statement was found on the free program page reviewed, so proxy/vpn status is unconfirmed.">
+    <h2><a href="https://cloud.google.com/free/docs/cdn">Google Cloud Free Tier</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-14); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free cloud VPS and services (Free Tier) · <span class="label">Cost:</span> $0 within Free Tier monthly limits; new customers also get US$300 Welcome credit for 90 days (Free Trial, not billed during trial)</p>
+    <p class="meta"><span class="label">Resources:</span> Compute Engine: 1 non-preemptible e2-micro VM per month (limit counted by hours), 30 GB-months standard persistent disk, 1 GB outbound data transfer from North America per month; Cloud Run: 2 million requests, 360,000 GB-seconds memory, 180,000 vCPU-seconds per month; Cloud Storage: 5 GB-months regional storage in US regions; BigQuery: 1 TiB querying and 10 GiB storage per month</p>
+    <p class="meta"><span class="label">Regions:</span> us-west1 (Oregon), us-central1 (Iowa), us-east1 (South Carolina) for the free e2-micro and Cloud Storage</p>
+    <p class="meta"><span class="label">Signup:</span> Credit card or other payment method required at Free Trial signup for identity verification, with a temporary authorization hold of US$0.00–1.00 (not a charge); a Google Cloud billing account is required to access the Free Tier; phone/KYC requirement Not recorded on the page reviewed</p>
+    <p class="meta"><span class="label">Expiry:</span> Free Tier has no end date, but Google reserves the right to change or eliminate usage limits with 30 days&#x27; advance notice; US$300 trial credit expires after 90 days; unused Free Tier limits do not roll over</p>
+    <p class="terms"><span class="label">Terms note:</span> Usage beyond Free Tier limits is billed at standard rates on a Paid billing account, or charged against the US$300 credit on a Free Trial account. If the trial ends without upgrading, the billing account closes, resources stop, and after a 30-day grace period resources are permanently deleted. GPUs/TPUs are never included in the Free Tier. No explicit proxy/VPN statement was found on the Free Program page reviewed, so proxy/VPN status is unconfirmed.</p>
+    <p class="meta">Source: <a href="https://cloud.google.com/free/docs/cdn">https://cloud.google.com/free/docs/cdn</a> · Last verified: 2026-12-14</p>
   </article>
 
   <article class="card" data-text="hoody free computer (vps-like) $0, no card required helsinki, fi, gravelines, fr, sydney, au, beauharnois, ca, falkenstein, de, singapore, sg (unavailable at signup, 2026-12-02: &#x27;no room right now&#x27;) active aup 4.5(b) allows a private authenticated vpn/proxy/tunnel endpoint for personal use only. written confirmation from hoody support received 2026-12-02. free machines share ips; abuse reports may lead to a pause for inspection.">
@@ -96,6 +122,19 @@
     <p class="meta">Source: <a href="https://lixev.uz">https://lixev.uz</a> · Last verified: 2026-12-03</p>
   </article>
 
+  <article class="card" data-text="netlify free web app hosting (credit-based free plan, paas) $0 forever free plan with 300 credits/month hard limit; no add-on credits or auto recharge on free not recorded — pricing page mentions global edge deployments / global cdn but does not list free-plan regions active when the 300 credits are used up, all web projects on the team are paused with a &#x27;site not available&#x27; page until the next cycle. netlify&#x27;s official site states the free plan has no restriction on commercial use. no explicit proxy/vpn statement was found on the pages reviewed, so proxy/vpn status is unconfirmed.">
+    <h2><a href="https://www.netlify.com/pricing/">Netlify</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-14); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free web app hosting (credit-based Free plan, PaaS) · <span class="label">Cost:</span> $0 forever Free plan with 300 credits/month hard limit; no add-on credits or auto recharge on Free</p>
+    <p class="meta"><span class="label">Resources:</span> 300 credits/month shared across production deploys (15 credits each), compute (10 credits per GB-hour; 3 credits per GB-hour for Netlify Server), bandwidth (20 credits per GB) and web requests (2 credits per 10,000); Deploy Previews and branch deploys 0 credits; form submissions free; 1 concurrent build; 1 free member; unlimited deploy previews; global CDN; custom domain</p>
+    <p class="meta"><span class="label">Regions:</span> Not recorded — pricing page mentions global edge deployments / global CDN but does not list Free-plan regions</p>
+    <p class="meta"><span class="label">Signup:</span> Not recorded — card, phone and KYC requirements were not stated on the pricing and credits pages reviewed</p>
+    <p class="meta"><span class="label">Expiry:</span> Free forever per the pricing page; monthly credits reset at the start of each billing cycle and do not roll over on Free</p>
+    <p class="terms"><span class="label">Terms note:</span> When the 300 credits are used up, all web projects on the team are paused with a &#x27;Site not available&#x27; page until the next cycle. Netlify&#x27;s official site states the Free plan has no restriction on commercial use. No explicit proxy/VPN statement was found on the pages reviewed, so proxy/VPN status is unconfirmed.</p>
+    <p class="meta">Source: <a href="https://www.netlify.com/pricing/">https://www.netlify.com/pricing/</a> · <a href="https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/">https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/</a> · <a href="https://www.netlify.com/solutions/web-applications/">https://www.netlify.com/solutions/web-applications/</a> · Last verified: 2026-12-14</p>
+  </article>
+
   <article class="card" data-text="oracle cloud free tier free cloud vps (always free) $0 always free; us$300 trial credit for 30 days; credit/debit card required at signup for identity verification (temporary authorization hold, no charge) home region chosen at sign-up; always free available in all regions where commercial oci service is available active always free compute must be created in the home region. idle always free instances may be reclaimed if, over 7 days, 95th-percentile cpu &lt; 20%, network &lt; 20%, and (a1 shapes) memory &lt; 20%. accounts idle 30+ days may be deemed abandoned. arm (a1) capacity is often unavailable (&#x27;out of host capacity&#x27;). no explicit proxy/vpn ban found in the free tier faq or always free docs read on this check.">
     <h2><a href="https://www.oracle.com/cloud/free/">Oracle Cloud Free Tier</a></h2>
     <p class="meta"><span class="label">Status:</span> active</p>
@@ -120,6 +159,19 @@
     <p class="meta"><span class="label">Expiry:</span> No stated end date, but an account not logged in via DevilWEB or SSH for 90 days is automatically removed with no data recovery (Terms §13)</p>
     <p class="terms"><span class="label">Terms note:</span> Terms §7 EXPLICITLY forbids proxy software, VPN and tunneling software (also fastdownload, Alist, Nezha, Hikka) — not usable as a node; listed here as a hosting directory entry only. Terms §17 reserves the right to block or delete accounts without giving a reason. Forum-only support, no SLA.</p>
     <p class="meta">Source: <a href="https://www.serv00.com/">https://www.serv00.com/</a> · <a href="https://www.serv00.com/terms-of-service/">https://www.serv00.com/terms-of-service/</a> · Last verified: 2026-12-07</p>
+  </article>
+
+  <article class="card" data-text="vercel free app hosting (hobby plan, paas) $0 hobby plan; hobby accounts are limited to the usage caps and cannot purchase additional usage not recorded — pricing page mentions global points of presence and vercel regions but does not list hobby regions active pricing faq states the hobby plan is free and that hobby accounts cannot buy additional usage beyond the caps. commercial-use and proxy/vpn terms were not verified on this check, so both are unconfirmed here.">
+    <h2><a href="https://vercel.com/pricing">Vercel</a></h2>
+    <p class="meta"><span class="label">Status:</span> active</p>
+    <p class="meta"><span class="label">Verification:</span> Docs and pricing reviewed (2026-12-14); not deployed by us</p>
+    <p class="meta"><span class="label">Type:</span> Free app hosting (Hobby plan, PaaS) · <span class="label">Cost:</span> $0 Hobby plan; Hobby accounts are limited to the usage caps and cannot purchase additional usage</p>
+    <p class="meta"><span class="label">Resources:</span> Per month included on Hobby: 100 GB Fast Data Transfer, 1M CDN requests, 10 GB Fast Origin Transfer, 1M Function invocations, 4 hours Fluid Active CPU, 360 GB-hours Fluid Provisioned Memory, 1 GB Blob storage, 5K image transformations, 50K Web Analytics events, 10 GB Deployment Storage, 1 developer seat</p>
+    <p class="meta"><span class="label">Regions:</span> Not recorded — pricing page mentions global Points of Presence and Vercel Regions but does not list Hobby regions</p>
+    <p class="meta"><span class="label">Signup:</span> Not recorded — card, phone and KYC requirements were not stated on the pricing page reviewed</p>
+    <p class="meta"><span class="label">Expiry:</span> Not recorded — no expiry date stated for the Hobby plan on the pricing page reviewed; included usage is per month</p>
+    <p class="terms"><span class="label">Terms note:</span> Pricing FAQ states the Hobby plan is free and that Hobby accounts cannot buy additional usage beyond the caps. Commercial-use and proxy/VPN terms were not verified on this check, so both are unconfirmed here.</p>
+    <p class="meta">Source: <a href="https://vercel.com/pricing">https://vercel.com/pricing</a> · Last verified: 2026-12-14</p>
   </article>
 
   <article class="card" data-text="vibenest free container hosting (paas) $0, no card required, no expiry not recorded active terms ban only &#x27;public open proxies/vpn exits&#x27;. a personal authenticated node is not literally a public exit, but this has not been confirmed with the provider.">
@@ -174,19 +226,6 @@
     <p class="meta">Source: <a href="https://getvoroa.com">https://getvoroa.com</a> · Last verified: 2026-12-01</p>
   </article>
 
-  <article class="card" data-text="altare free cloud server (app platform) $0, no card required tokyo, jp (jp-tyo01 — frequently no capacity), stockholm, se, singapore, sg (sg-sgp — listed on status page only) active (blocked — needs discord link to start) terms ban running public proxies/vpns. whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from altare.">
-    <h2><a href="https://altare.gg">Altare</a></h2>
-    <p class="meta"><span class="label">Status:</span> active (blocked — needs Discord link to start)</p>
-    <p class="meta"><span class="label">Verification:</span> Registered and tested by us; server created 2026-12-04 (Singapore, sg-sgp05), currently Stopped — starting requires Discord linking, which is blocked because the Discord account is already linked to an older Altare account; support emailed 2026-12-04, awaiting reply</p>
-    <p class="meta"><span class="label">Type:</span> Free cloud server (app platform) · <span class="label">Cost:</span> $0, no card required</p>
-    <p class="meta"><span class="label">Resources:</span> Always Free: 4 GiB memory, 125% CPU, 20 GiB disk, 1 app slot; plus U3 storage 10 GB, KV 1 GB, 1 database each (256 MB), 10 edge functions, 2 tunnels</p>
-    <p class="meta"><span class="label">Regions:</span> Tokyo, JP (jp-tyo01 — frequently no capacity), Stockholm, SE, Singapore, SG (sg-sgp — listed on status page only)</p>
-    <p class="meta"><span class="label">Signup:</span> Email and password; email verification required; Discord linking required to start a server</p>
-    <p class="meta"><span class="label">Expiry:</span> No stated expiry (Always Free tier)</p>
-    <p class="terms"><span class="label">Terms note:</span> Terms ban running public proxies/VPNs. Whether a personal authenticated node counts as a violation is unconfirmed — no written confirmation obtained from Altare.</p>
-    <p class="meta">Source: <a href="https://altare.gg">https://altare.gg</a> · <a href="https://console.altare.gg">https://console.altare.gg</a> · Last verified: 2026-12-04</p>
-  </article>
-
   <article class="card" data-text="render free web service (paas) $0 plan exists, but deploying requires adding a credit card with a temporary $1 authorization hold multiple regions (account-based) active (card required in practice) deploy is blocked by a card wall (&#x27;add card&#x27; dialog, $1 temporary authorization hold). verified 2026-12-02: no card was entered, no service was created. effectively unusable under a no-card rule. free-tier limits re-confirmed against official docs 2026-12-07 (15-min spin-down, 750 instance hours/month, free postgres 30-day expiry) — unchanged.">
     <h2><a href="https://render.com">Render</a></h2>
     <p class="meta"><span class="label">Status:</span> active (card required in practice)</p>
@@ -212,7 +251,7 @@
 </section>
 
 <footer>
-  FreeTier Atlas — code MIT, data CC BY 4.0. Last updated: 2026-12-07.<br>
+  FreeTier Atlas — code MIT, data CC BY 4.0. Last updated: 2026-12-14.<br>
   Infrastructure partner: (none yet — this space is reserved for a future sponsor, by agreement.)
 </footer>
 

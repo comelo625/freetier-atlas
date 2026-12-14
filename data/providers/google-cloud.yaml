@@ -1,0 +1,15 @@
+name: Google Cloud Free Tier
+url: https://cloud.google.com/free/docs/cdn
+type: Free cloud VPS and services (Free Tier)
+cost: "$0 within Free Tier monthly limits; new customers also get US$300 Welcome credit for 90 days (Free Trial, not billed during trial)"
+resources: "Compute Engine: 1 non-preemptible e2-micro VM per month (limit counted by hours), 30 GB-months standard persistent disk, 1 GB outbound data transfer from North America per month; Cloud Run: 2 million requests, 360,000 GB-seconds memory, 180,000 vCPU-seconds per month; Cloud Storage: 5 GB-months regional storage in US regions; BigQuery: 1 TiB querying and 10 GiB storage per month"
+regions:
+  - "us-west1 (Oregon), us-central1 (Iowa), us-east1 (South Carolina) for the free e2-micro and Cloud Storage"
+signup: "Credit card or other payment method required at Free Trial signup for identity verification, with a temporary authorization hold of US$0.00–1.00 (not a charge); a Google Cloud billing account is required to access the Free Tier; phone/KYC requirement Not recorded on the page reviewed"
+expiry: "Free Tier has no end date, but Google reserves the right to change or eliminate usage limits with 30 days' advance notice; US$300 trial credit expires after 90 days; unused Free Tier limits do not roll over"
+terms_notes: "Usage beyond Free Tier limits is billed at standard rates on a Paid billing account, or charged against the US$300 credit on a Free Trial account. If the trial ends without upgrading, the billing account closes, resources stop, and after a 30-day grace period resources are permanently deleted. GPUs/TPUs are never included in the Free Tier. No explicit proxy/VPN statement was found on the Free Program page reviewed, so proxy/VPN status is unconfirmed."
+status: active
+verification: "Docs and pricing reviewed (2026-12-14); not deployed by us"
+source:
+  - https://cloud.google.com/free/docs/cdn
+last_verified: "2026-12-14"

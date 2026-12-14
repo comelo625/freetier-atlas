@@ -4,7 +4,7 @@
 
 An open, sourced directory of free-tier cloud hosting offers — so developers and students can find honest free hosting for non-commercial projects, with verified facts instead of marketing claims.
 
-**Status:** live, 12 providers listed, updated weekly. No users yet — see the roadmap below before applying for any hosting grant with this project.
+**Status:** live, 15 providers listed, updated weekly. No users yet — see the roadmap below before applying for any hosting grant with this project.
 
 ## How to use it
 

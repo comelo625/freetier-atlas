@@ -2,7 +2,7 @@ name: Faable
 url: https://faable.com
 type: Free app hosting (PaaS)
 cost: "€0, permanent free plan, no card required"
-resources: "Free tier: up to 3 projects per account; apps run on bi.xs (0.6 vCPU, 512 MB); managed Node, Python and PHP buildpacks only (no Dockerfile on free); up to 60 GiB-hours of compute per month; 10 GB egress per month; 50 deployments per day"
+resources: "Free tier: up to 3 projects per account; apps run on bi.xs (0.6 vCPU, 512 MB); managed Node, Python and PHP buildpacks only (no Dockerfile on free); up to 60 GiB-hours of compute per month; 10 GB egress per month; 50 successful deployments per day per project"
 regions:
   - EU (apps and data hosted in the EU)
 signup: "Git account sign-up; no card"
@@ -12,4 +12,4 @@ status: active
 verification: "Docs and pricing reviewed (2026-12-03); not deployed by us"
 source:
   - https://faable.com/docs/deploy/pricing
-last_verified: "2026-12-03"
+last_verified: "2026-12-14"
