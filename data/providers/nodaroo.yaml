@@ -8,9 +8,9 @@ regions:
   - Amsterdam, NL (no Japan or Singapore)
 signup: "Sign-in via Discord ('Continue with Discord')"
 expiry: "Not recorded"
-terms_notes: "Terms are silent on proxy/VPN/tunnel use. Provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the Discord sign-in redirect failed on mobile the same day."
+terms_notes: "Terms are silent on proxy/VPN/tunnel use. Provider is very unstable: automated checks were repeatedly blocked by bot checks (2026-12-03), and the Discord sign-in redirect failed on mobile the same day. Re-checked 2026-12-21: free.nodaroo.com is still live and still sign-in via Discord ('Continue with Discord'); free conditions behind the sign-in were not re-verified."
 status: active (unstable)
-verification: "Attempted by us; blocked by bot checks (2026-12-03)"
+verification: "Attempted by us; blocked by bot checks (2026-12-03); sign-in page re-checked (2026-12-21)"
 source:
   - https://free.nodaroo.com
-last_verified: "2026-12-03"
+last_verified: "2026-12-21"

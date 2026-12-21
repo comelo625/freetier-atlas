@@ -3,6 +3,15 @@
 All notable changes to FreeTier Atlas, in reverse chronological order. Only
 real, completed work is listed — no planned or projected items.
 
+## 2026-12-21
+
+- Added 3 providers: Supabase, Neon, PythonAnywhere (18 providers total).
+  All facts verified against official pricing/docs pages; none deployed
+  by us.
+- Re-checked Nodaroo: free.nodaroo.com is still live and still sign-in
+  via Discord; free conditions behind the sign-in were not re-verified;
+  last_verified updated.
+
 ## 2026-12-14
 
 - Added 3 providers: Google Cloud Free Tier, Vercel, Netlify (15 providers

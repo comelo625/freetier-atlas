@@ -1,0 +1,16 @@
+name: PythonAnywhere
+url: https://www.pythonanywhere.com/pricing/
+type: Free Python web app hosting (Beginner account)
+cost: "$0/month Beginner plan"
+resources: "1 web app at your-username.pythonanywhere.com with 1 web worker; up to 2 consoles; 512 MB private file storage; 100 CPU-seconds per day for consoles and tasks; low bandwidth; free SSL; outbound internet from your code restricted to specific sites via HTTP(S) only; no SSH, no scheduled tasks, no always-on tasks, no MySQL for new free accounts"
+regions:
+  - "US and EU systems (per the official free-account changes announcement); exact datacentre locations not recorded"
+signup: "Not recorded — card, phone and KYC requirements were not stated on the pricing page reviewed"
+expiry: "Free account has no stated end date; unused free web apps expire after 1 month and must be renewed"
+terms_notes: "From January 2026, free accounts get community-powered support instead of direct support; for new users, scheduled tasks and MySQL moved to the paid Developer tier ($10/month). No explicit proxy/VPN statement was found on the pages reviewed, so proxy/VPN status is unconfirmed."
+status: active
+verification: "Docs and pricing reviewed (2026-12-21); not deployed by us"
+source:
+  - https://www.pythonanywhere.com/pricing/
+  - https://blog.pythonanywhere.com/221/
+last_verified: "2026-12-21"

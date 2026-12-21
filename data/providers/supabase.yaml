@@ -1,0 +1,16 @@
+name: Supabase
+url: https://supabase.com/pricing
+type: Free backend hosting (Postgres database, auth, storage, Edge Functions)
+cost: "$0/month Free plan"
+resources: "Limit of 2 active projects; per project: 500 MB database size (shared CPU, 500 MB RAM), unlimited API requests, 50,000 monthly active users, 5 GB egress, 5 GB cached egress, 1 GB file storage; community support; no automatic backups on Free"
+regions:
+  - "Not recorded — regions were not listed on the pricing pages reviewed"
+signup: "Not recorded — card, phone and KYC requirements were not stated on the pricing pages reviewed"
+expiry: "No time limit stated for the Free plan; free projects are paused after 1 week of inactivity"
+terms_notes: "Paused free projects can be unpaused; the pricing FAQ says you can have as many paused projects as you want. Projects on paid plans are not paused for inactivity. No explicit proxy/VPN statement was found on the pages reviewed, so proxy/VPN status is unconfirmed."
+status: active
+verification: "Docs and pricing reviewed (2026-12-21); not deployed by us"
+source:
+  - https://supabase.com/pricing
+  - https://supabase.com/llms-full.txt
+last_verified: "2026-12-21"
